@@ -10,9 +10,9 @@ from pathlib import Path
 
 # The clock did its job; the snooze button did the rest. One line only.
 LINE = (
-    "Please excuse him: I rang at seven, sharp and smug, he negotiated "
-    "with the snooze button for forty minutes, and somehow I'm the one "
-    "writing this note like I overslept."
+    "Please excuse him: I rang at 7:00, sharp and smug; he hit snooze "
+    "five times, thanked me by unplugging me, and somehow I'm writing "
+    "this note like I overslept."
 )
 assert "\n" not in LINE and len(LINE) <= 200
 
